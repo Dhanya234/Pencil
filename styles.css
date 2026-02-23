@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;display:flex;flex-direction:column;background:#f6f8fb;color:#0f1720}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid #e6eef6;background:#fff}
+.logo{font-weight:700;letter-spacing:1px}
+.site-nav a{margin-left:14px;color:#334155;text-decoration:none;font-size:14px}
+.hero{padding:32px 28px;background:linear-gradient(180deg,#fff,#f8fafc);border-bottom:1px solid #eef2f7}
+.hero h1{font-size:24px;margin-bottom:8px;color:#0f1720}
+.hero p{color:#475569}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px;padding:20px 28px}
+.card{background:#fff;border:1px solid #e6eef6;border-radius:8px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.pencil-ico{width:36px;height:110px;border-radius:6px;position:relative}
+.pencil-ico::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:12px solid #333;top:-12px}
+.pencil-ico.graphite{background:linear-gradient(#e6e6e6,#cfcfcf);box-shadow:inset 0 0 0 3px #d9d9d9}
+.pencil-ico.hb{background:linear-gradient(#f5f0d6,#f1e6b8);box-shadow:inset 0 0 0 3px #f0e6b0}
+.pencil-ico.colored{background:linear-gradient(45deg,#ffb3b3,#ffd166)}
+.pencil-ico.mech{background:linear-gradient(#dfe7f3,#cbd7ee)}
+.pencil-ico.charcoal{background:linear-gradient(#c9bdbd,#a89a9a)}
+.pencil-ico.premium{background:linear-gradient(#f7e6d6,#f2d6b8)}
+.card h3{font-size:15px;color:#0f1720}
+.price{color:#0f1720;font-weight:600}
+.btn{padding:8px 12px;border-radius:6px;border:1px solid #e2e8f0;background:#0f1720;color:#fff;cursor:pointer}
+.site-footer{padding:16px 28px;color:#64748b;background:#fff;border-top:1px solid #eef2f7;margin-top:auto;text-align:center}
+@media(max-width:520px){.products{grid-template-columns:repeat(2,1fr)}.pencil-ico{height:90px}}
